@@ -11,7 +11,7 @@
 
 #### Profile Views :
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=D891EF&style=for-the-badge&label=VIEWS" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=tanishka-sharma1925&color=D891EF&style=for-the-badge&label=VIEWS" alt="Profile Views" />
 
 ## About Me
 
