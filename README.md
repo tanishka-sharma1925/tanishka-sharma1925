@@ -34,22 +34,7 @@
 ## Tech Stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=py,c,cpp,js,html,css,react,nodejs,fastapi,flask,mysql,mongodb,tensorflow,sklearn,git,github,docker,postman,vscode&perline=10" alt="Tech stack" />
-<br /><br />
-<img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<br />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+<img src="https://skillicons.dev/icons?i=py,cpp,js,react,nodejs,fastapi,flask,mysql,mongodb,tensorflow,sklearn,docker,git,github&perline=14" alt="Tech stack" />
 </div>
 
 ## Projects
