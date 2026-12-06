@@ -91,11 +91,10 @@ Industry project at Bangalore International Airport Limited (BIAL). Asset data m
 
 ## GitHub Stats
 
+## GitHub Stats
+
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tanishka-sharma1925&show_icons=true&theme=radical&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanishka-sharma1925&layout=compact&theme=radical&hide_border=true" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=tanishka-sharma1925&theme=radical&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=tanishka-sharma1925&theme=radical&hide_border=true" alt="GitHub streak" />
 </div>
 
 ## Connect With Me
