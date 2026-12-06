@@ -91,8 +91,6 @@ Industry project at Bangalore International Airport Limited (BIAL). Asset data m
 
 ## GitHub Stats
 
-## GitHub Stats
-
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=tanishka-sharma1925&theme=radical&hide_border=true" alt="GitHub streak" />
 </div>
