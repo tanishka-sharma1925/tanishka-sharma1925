@@ -83,6 +83,12 @@ Industry project at Bangalore International Airport Limited (BIAL). Asset data m
 * Microsoft AI & ML (Introduction to ML, Azure AI, Responsible Generative AI)
 * Salesforce Certified Administrator *(in progress)*
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tanishka-sharma1925/tanishka-sharma1925/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tanishka-sharma1925/tanishka-sharma1925/output/github-snake.svg" />
+  <img alt="github contribution snake" src="https://raw.githubusercontent.com/tanishka-sharma1925/tanishka-sharma1925/output/github-snake.svg" />
+</picture>
+
 ## GitHub Stats
 
 <div align="center">
