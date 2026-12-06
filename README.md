@@ -25,7 +25,7 @@
 </td>
 <td valign="middle" align="center" width="40%">
 
-<img alt="Coding" width="380" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWNhYmsxZXRzeWZndnJncHRrOHB4MWFqd2M2dWFqa3lrbHpnOXFncyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/84SFZf1BKgzeny1WxQ/giphy.gif" />
+<img alt="Coding" width="380" src="https://media.giphy.com/media/E1Kd3pQwrsMtQbNkt0/giphy.gif" />
 
 </td>
 </tr>
