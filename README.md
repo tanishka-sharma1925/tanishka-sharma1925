@@ -1,13 +1,13 @@
 <div align="center">
-  <h3>Tanishka Sharma</h3>
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3500&color=D891EF&center=true&vCenter=true&width=700&lines=Final-Year+B.Tech+CSE+(AI+%26+ML);AI%2FML+Intern+%40+Bangalore+International+Airport;Building+RAG+%26+GraphRAG+Systems;Python+%7C+LLMs+%7C+Knowledge+Graphs;Always+Learning+New+Things" alt="Typing SVG" />
-  </a>
+<h3>Tanishka Sharma</h3>
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3500&color=D891EF&center=true&vCenter=true&width=700&lines=Final-Year+B.Tech+CSE+%7C+AI+%26+ML;AI%2FML+Intern+at+BIAL;Building+RAG+and+GraphRAG+Systems;Always+Learning+New+Things" alt="Typing SVG" />
+</a>
 </div>
 
-<table style="border: none; border-collapse: collapse;">
-  <tr>
-    <td valign="top">
+<table>
+<tr>
+<td valign="top">
 
 #### Profile Views :
 
@@ -22,26 +22,34 @@
 * 🌍 Exploring how AI/ML can solve real-world industry problems
 * 🔭 I prefer building projects that combine **software engineering + AI/data**
 
-    </td>
-    <td valign="middle" align="center" width="40%">
+</td>
+<td valign="middle" align="center" width="40%">
 
 <img alt="Coding" width="380" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWNhYmsxZXRzeWZndnJncHRrOHB4MWFqd2M2dWFqa3lrbHpnOXFncyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/84SFZf1BKgzeny1WxQ/giphy.gif" />
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 ## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,js,html,css,react,nodejs,fastapi,flask,mysql,mongodb,neo4j,tensorflow,sklearn,pandas,numpy,matplotlib,spark,powerbi,git,github,docker,postman,vscode&perline=9" alt="Tech stack" />
-  <br /><br />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+<img src="https://skillicons.dev/icons?i=py,c,cpp,js,html,css,react,nodejs,fastapi,flask,mysql,mongodb,tensorflow,sklearn,git,github,docker,postman,vscode&perline=10" alt="Tech stack" />
+<br /><br />
+<img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<br />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
 </div>
 
 ## Projects
