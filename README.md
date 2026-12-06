@@ -66,7 +66,7 @@ Land-cover classification on the EuroSAT multispectral dataset with a spectral a
 
 ### 📄 Multi-Document Question Answering System (RAG)
 
-**Python • LangChain • FAISS • ChromaDB • OCR • LLMs**
+**Python • LangChain • Qdrant • Groq • OCR • LLMs**
 
 End-to-end RAG pipeline to query PDFs and images, with OCR, document parsing, semantic chunking and vector retrieval to reduce hallucination.
 
