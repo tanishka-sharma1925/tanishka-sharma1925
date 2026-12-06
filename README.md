@@ -1,16 +1,101 @@
-## Hi there 👋
+<div align="center">
+  <h3>Tanishka Sharma</h3>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3500&color=D891EF&center=true&vCenter=true&width=700&lines=Final-Year+B.Tech+CSE+(AI+%26+ML);AI%2FML+Intern+%40+Bangalore+International+Airport;Building+RAG+%26+GraphRAG+Systems;Python+%7C+LLMs+%7C+Knowledge+Graphs;Always+Learning+New+Things" alt="Typing SVG" />
+  </a>
+</div>
 
-<!--
-**tanishka-sharma1925/tanishka-sharma1925** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<table style="border: none; border-collapse: collapse;">
+  <tr>
+    <td valign="top">
 
-Here are some ideas to get you started:
+#### Profile Views :
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=D891EF&style=for-the-badge&label=VIEWS" alt="Profile Views" />
+
+## About Me
+
+* 🎓 Final-year **B.Tech CSE (AI & ML)** student at **Manipal University Jaipur**
+* 🤖 Interested in **LLMs, RAG, GraphRAG, NLP and Machine Learning**
+* 🛫 Interned at **Bangalore International Airport Limited (BIAL)**, building a GraphRAG-based decision support engine
+* 🛠️ Currently focusing on **retrieval pipelines, knowledge graphs, and AI-powered backends** (FastAPI, Neo4j)
+* 🌍 Exploring how AI/ML can solve real-world industry problems
+* 🔭 I prefer building projects that combine **software engineering + AI/data**
+
+    </td>
+    <td valign="middle" align="center" width="40%">
+
+<img alt="Coding" width="380" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExMWNhYmsxZXRzeWZndnJncHRrOHB4MWFqd2M2dWFqa3lrbHpnOXFncyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/84SFZf1BKgzeny1WxQ/giphy.gif" />
+
+    </td>
+  </tr>
+</table>
+
+## Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,js,html,css,react,nodejs,fastapi,flask,mysql,mongodb,neo4j,tensorflow,sklearn,pandas,numpy,matplotlib,spark,powerbi,git,github,docker,postman,vscode&perline=9" alt="Tech stack" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6446?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+</div>
+
+## Projects
+
+### 🛰️ Satellite Land-Cover Classification (CNN & ResNet)
+
+**Python • TensorFlow • CNN • ResNet • EuroSAT**
+
+Land-cover classification on the EuroSAT multispectral dataset with a spectral ablation across RGB, RGB+NIR and 13-band inputs. Reached **93.27%** (CNN) and **95.93%** (ResNet, RGB+NIR+SWIR), and found that full-band input actually dropped to 92.93%, the "NIR paradox".
+
+<a href="https://github.com/tanishka-sharma1925/multispectral">
+  <img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github" />
+</a>
+
+### 📄 Multi-Document Question Answering System (RAG)
+
+**Python • LangChain • FAISS • ChromaDB • OCR • LLMs**
+
+End-to-end RAG pipeline to query PDFs and images, with OCR, document parsing, semantic chunking and vector retrieval to reduce hallucination.
+
+<a href="https://github.com/tanishka-sharma1925/rag-project">
+  <img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github" />
+</a>
+
+### ✈️ GraphRAG Asset Repair vs. Replace Decision Engine
+
+**Neo4j • GraphRAG • Python • Rule-based Engine**
+
+Industry project at Bangalore International Airport Limited (BIAL). Asset data modeled in Neo4j with deterministic rules combining cost, age and failure-frequency signals to support repair-vs-replace decisions. *(Code is private due to company confidentiality.)*
+
+## Experience
+
+* **AI/ML Intern**, Bangalore International Airport Limited (BIAL), *Jun 2026 – Jul 2026*
+* **Junior Committee Member**, IEEE WIE MUJ, *Aug 2024 – May 2025*
+
+## Certifications
+
+* Deloitte Australia Job Simulations (Cyber Security, Data Analytics), Forage
+* Microsoft AI & ML (Introduction to ML, Azure AI, Responsible Generative AI)
+* Salesforce Certified Administrator *(in progress)*
+
+## GitHub Stats
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tanishka-sharma1925&show_icons=true&theme=radical&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanishka-sharma1925&layout=compact&theme=radical&hide_border=true" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=tanishka-sharma1925&theme=radical&hide_border=true" />
+</div>
+
+## Connect With Me
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/tanishkasharma19/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:tanishkasharma1925@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
+</div>
