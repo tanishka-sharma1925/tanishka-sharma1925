@@ -1,7 +1,5 @@
 <div align="center">
 <h3>Tanishka Sharma</h3>
-<p><b>Final-Year B.Tech CSE (AI & ML) | AI/ML Intern at BIAL | RAG & GraphRAG</b></p>
-</div>
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3500&color=D891EF&center=true&vCenter=true&width=700&lines=Final-Year+B.Tech+CSE+%7C+AI+%26+ML;AI%2FML+Intern+at+BIAL;Building+RAG+and+GraphRAG+Systems;Always+Learning+New+Things" alt="Typing SVG" />
 </a>
