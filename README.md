@@ -70,12 +70,6 @@ Industry project at Bangalore International Airport Limited (BIAL). Asset data m
 * **AI/ML Intern**, Bangalore International Airport Limited (BIAL), *Jun 2026 – Jul 2026*
 * **Junior Committee Member**, IEEE WIE MUJ, *Aug 2024 – May 2025*
 
-## Certifications
-
-* Deloitte Australia Job Simulations (Cyber Security, Data Analytics), Forage
-* Microsoft AI & ML (Introduction to ML, Azure AI, Responsible Generative AI)
-* Salesforce Certified Administrator *(in progress)*
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tanishka-sharma1925/tanishka-sharma1925/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tanishka-sharma1925/tanishka-sharma1925/output/github-snake.svg" />
